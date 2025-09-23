@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Verse Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕊️</text></svg>">
+</head>
+<body class="bg-emerald-50 min-h-screen flex flex-col font-serif">
+    <!-- Generating and displaying random Bible verses -->
+    <header class="bg-white shadow-sm p-6 text-center">
+        <h1 class="text-2xl font-bold text-emerald-900">Bible Verse Generator📖</h1>
+        <p class="text-sm text-emerald-700 mt-1">Find peace in scripture</p>
+
+         <!-- Divider with cross -->
+    <div class="flex items-center justify-center mt-4">
+    <div class="border-t border-emerald-200 w-1/4"></div>
+    <span class="mx-2 text-emerald-600">✝</span>
+    <div class="border-t border-emerald-200 w-1/4"></div>
+    </div>
+
+    </header>
+
+    <main class="flex-grow flex flex-col items-center justify-center p-6">
+        <div class="max-w-xl w-full bg-white rounded-xl shadow-md p-8 text-center">
+        <!--Verse Display-->
+        <p id="verse" class="text-lg italic text-emerald-900 mb-8">
+        Click the button to display verse
+        </p>
+        <!--Change Button -->
+        <button onclick="generateVerse()" class="bg-emerald-600 text-white px-6 py-3 rounded-md hover:bg-emerald-700 transition-colors">New Verse</button>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t text-emerald-700 p-4 text-center text-sm">
+        <p>© 2025 Dammy Timmy</p>
+    </footer>
+    <script>
+        async function generateVerse(){
+            try{
+                //fetch random verse using a Bible API in json format
+                const response = await fetch("https://labs.bible.org/api/?passage=random&type=json");
+                const data = await response.json();
+                const verse = `
+                ${data[0].bookname} ${data[0].chapter}:${data[0].verse} - ${data[0].text}
+                `;
+
+                //Displaying The Bible Verse
+                document.getElementById("verse").innerHTML = verse;
+            }
+            catch(error){
+
+                //Catching and diaplaying error
+                document.getElementById("verse").innerHTML = "Error trying to load!!";
+                console.log(error);
+            }
+        }
+    </script>
+</body>
+</html>

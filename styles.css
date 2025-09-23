@@ -1,0 +1,79 @@
+/* 
+Tailwind classes
+//body
+bg-emerald-50 → sets a very light emerald background for the whole page.
+min-h-screen → makes the body at least the height of the viewport (so footer stays at the bottom even if content is short)
+flex → makes the body a flex container, enabling easy vertical layout of header/main/footer.
+flex-col → flex items (header, main, footer) are stacked vertically.
+font-serif → changes the text font to a serif font, which gives a more book-like, devotional feel.
+
+
+//Header
+bg-white → white background for the header.
+shadow-sm → adds a small shadow for subtle depth
+p-6 → padding of 1.5rem on all sides (Tailwind spacing scale)
+text-center → centers all text horizontally in the header
+
+//Title
+text-2xl → sets the font size to ~1.5rem (Tailwind predefined).
+font-bold → bold text.
+text-emerald-900 → dark emerald color for strong emphasis.
+
+//Subtitle
+text-sm → smaller font size (~0.875rem).
+text-emerald-700 → medium-dark emerald color.
+mt-1 → margin-top of 0.25rem (tiny space below the heading).
+
+//Divider using a cross
+parent div:
+flex → makes container a flexbox (children aligned in a row by default).
+items-center → vertically centers items in the flex row.
+justify-center → horizontally centers the row.
+mt-4 → margin-top 1rem (space above divider).
+
+child div:
+border-t → top border only.
+border-emerald-200 → very light emerald border color.
+w-1/4 → width is 25% of the parent.
+mx-2 → horizontal margin 0.5rem (space around the cross).
+text-emerald-600 → medium emerald color for the cross symbol.
+
+//Main
+flex-grow → main section expands to fill available vertical space between header and footer.
+flex flex-col → main is a vertical flex container.
+items-center → center children horizontally.
+justify-center → center children vertically.
+p-6 → padding 1.5rem all around.
+
+//Verse Card
+max-w-xl → maximum width ~36rem (limits the card size).
+w-full → width 100% of parent (so it shrinks on smaller screens).
+bg-white → white card background.
+rounded-xl → extra-large rounded corners.
+shadow-md → medium shadow for depth.
+p-8 → padding 2rem all around.
+text-center → centers text inside the card
+
+//Verse Text
+text-lg → slightly larger than normal text (~1.125rem).
+italic → italic font style.
+text-emerald-900 → dark emerald for readability.
+mb-8 → margin-bottom 2rem (space before the button)
+
+//Button
+bg-emerald-600 → medium-dark emerald background.
+text-white → white text.
+px-6 → horizontal padding 1.5rem.
+py-3 → vertical padding 0.75rem.
+rounded-md → medium rounded corners.
+hover:bg-emerald-700 → darker emerald when hovered.
+transition-colors → smooth color transition on hover.
+
+//Footer
+bg-white → white background.
+border-t → top border only (subtle separation from main).
+text-emerald-700 → medium-dark emerald text.
+p-4 → padding 1rem all around.
+text-center → center text horizontally.
+text-sm → smaller text (~0.875rem).
+*/
