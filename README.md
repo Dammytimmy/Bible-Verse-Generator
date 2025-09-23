@@ -118,5 +118,5 @@ bible-verse-generator/
 ---
 
 ## 🔗 GitHub Pages
-
+https://damzg.github.io/bible-verse-generator/
 
